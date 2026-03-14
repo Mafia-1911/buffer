@@ -1,0 +1,4 @@
+project_id = "rberafwqyavrrfuccjgu"
+
+[functions.ai-planner]
+verify_jwt = false
