@@ -1,8 +1,8 @@
-import { useAuth } from "./hooks/useAuth";
+import { useAuth } from "@/hooks/useAuth";
 import { Navigate, Outlet, useLocation, Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { Brain, LayoutDashboard, Target, Calendar, BookOpen, LogOut, Settings } from "lucide-react";
-import { Button } from "./components/ui/button";
+import { Button } from "@/components/ui/button";
 
 const navItems = [
   { icon: LayoutDashboard, label: "Dashboard", path: "/dashboard" },
